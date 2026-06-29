@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+backend/.venv/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+
+# Dataset
+datasets/
+outputs/
+checkpoints/
+logs/
+
+# Model
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+frontend/node_modules/
+
+# Build
+dist/
+build/
